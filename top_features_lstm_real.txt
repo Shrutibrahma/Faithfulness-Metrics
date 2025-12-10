@@ -1,0 +1,18 @@
+Top 15 Network Features - LSTM
+============================================================
+
+ 1. stime
+ 2. smeansz
+ 3. ltime
+ 4. sport
+ 5. ct_srv_dst
+ 6. ct_srv_src
+ 7. ct_dst_sport_ltm
+ 8. dtcpb
+ 9. stcpb
+10. ct_dst_src_ltm
+11. dintpkt
+12. ackdat
+13. ct_src_dport_ltm
+14. sjit
+15. dwin

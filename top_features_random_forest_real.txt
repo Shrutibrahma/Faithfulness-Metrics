@@ -1,0 +1,18 @@
+Top 15 Network Features - Random Forest
+============================================================
+
+ 1. sttl
+ 2. ct_state_ttl
+ 3. dttl
+ 4. ackdat
+ 5. tcprtt
+ 6. synack
+ 7. dmeansz
+ 8. dload
+ 9. ct_srv_dst
+10. ct_dst_src_ltm
+11. dbytes
+12. ct_srv_src
+13. dpkts
+14. dintpkt
+15. dur

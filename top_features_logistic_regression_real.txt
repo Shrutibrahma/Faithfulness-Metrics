@@ -1,0 +1,18 @@
+Top 15 Network Features - Logistic Regression
+============================================================
+
+ 1. ct_state_ttl
+ 2. dttl
+ 3. trans_depth
+ 4. swin
+ 5. dwin
+ 6. ct_dst_ltm
+ 7. dmeansz
+ 8. sloss
+ 9. ct_srv_dst
+10. ct_dst_src_ltm
+11. is_sm_ips_ports
+12. ct_dst_sport_ltm
+13. ltime
+14. stime
+15. dload

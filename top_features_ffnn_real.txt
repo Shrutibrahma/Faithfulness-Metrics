@@ -1,0 +1,18 @@
+Top 15 Network Features - FFNN
+============================================================
+
+ 1. ct_dst_sport_ltm
+ 2. ct_srv_dst
+ 3. sport
+ 4. ackdat
+ 5. synack
+ 6. dur
+ 7. res_bdy_len
+ 8. dttl
+ 9. ct_dst_src_ltm
+10. ltime
+11. stime
+12. dtcpb
+13. ct_srv_src
+14. tcprtt
+15. trans_depth
